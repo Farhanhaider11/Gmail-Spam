@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spam Email Classifier</title>
+    <link rel="stylesheet" href="/frontend/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="card">
+        <p class="eyebrow">Spam Detection API</p>
+        <h1>Classify an email in seconds</h1>
+        <p class="subtitle">
+          Paste raw email content below and the model will predict whether it is spam.
+        </p>
+
+        <form id="prediction-form" class="form">
+          <label for="email-text">Email Text</label>
+          <textarea
+            id="email-text"
+            name="text"
+            placeholder="Paste the full email content here..."
+            rows="12"
+            required
+          ></textarea>
+          <button type="submit" id="submit-btn">Analyze Email</button>
+        </form>
+
+        <div id="loading" class="loading hidden">Analyzing email...</div>
+        <div id="result" class="result hidden"></div>
+      </section>
+    </main>
+
+    <script src="/frontend/app.js"></script>
+  </body>
+</html>
+
